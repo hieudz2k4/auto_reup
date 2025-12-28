@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <title>{{__MSG_appName__}}</title>
+        <link rel="stylesheet" href="/css/common.css">
+        <style>
+            html, body {
+                min-height: 100%;
+                display: flex;
+                flex-direction: column;
+            }
+            body, #app {
+                display: flex;
+                flex-direction: column;
+                flex: 1;
+            }
+
+            @media (prefers-color-scheme: dark) {
+                html {
+                    background: #2F3033;
+                }
+            }
+        </style>
+      <script type="module" crossorigin src="/assets/index.html.js"></script>
+      <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill.js">
+      <link rel="modulepreload" crossorigin href="/assets/store.js">
+      <link rel="modulepreload" crossorigin href="/assets/index.js">
+      <link rel="modulepreload" crossorigin href="/assets/constants.js">
+      <link rel="modulepreload" crossorigin href="/assets/FeedbackDialog.js">
+    </head>
+    <body>
+        <div id="app"></div>
+        <div id="toast-container"></div>
+        
+    </body>
+</html>

@@ -1,0 +1,563 @@
+{
+   "___": {
+      "message": ""
+   },
+   "appDescription": {
+      "description": "The description of the application",
+      "message": "Tra cứu từ ngữ và dịch văn bản ngay trong thẻ hiện tại một cách dễ dàng và tiện lợi."
+   },
+   "appName": {
+      "description": "The name of the application",
+      "message": "Từ điển và Dịch"
+   },
+   "btn_cancel": {
+      "message": "Hủy"
+   },
+   "btn_submit": {
+      "message": "Gửi"
+   },
+   "context_menu_airewrite": {
+      "message": "Viết lại với AI"
+   },
+   "context_menu_chatgpt": {
+      "message": "ChatGPT"
+   },
+   "context_menu_chatgpt_change_lang": {
+      "message": "Ngôn ngữ trả lời"
+   },
+   "context_menu_chatgpt_change_lang_cn": {
+      "message": "Tiếng Trung"
+   },
+   "context_menu_chatgpt_change_lang_en": {
+      "message": "Tiếng Anh"
+   },
+   "context_menu_chatgpt_change_lang_origin": {
+      "message": "Ngôn ngữ gốc"
+   },
+   "context_menu_chatgpt_change_lang_vi": {
+      "message": "Tiếng Việt"
+   },
+   "context_menu_chatgpt_explain": {
+      "message": "Giải thích"
+   },
+   "context_menu_chatgpt_proofread": {
+      "message": "Tìm và sửa lỗi"
+   },
+   "context_menu_chatgpt_quiz": {
+      "message": "Đố tôi đi"
+   },
+   "context_menu_chatgpt_settings": {
+      "message": "Cài đặt"
+   },
+   "context_menu_chatgpt_summarize": {
+      "message": "Tóm tắt"
+   },
+   "context_menu_translate": {
+      "description": "Context menu template to prompt translation",
+      "message": "Dịch: %s"
+   },
+   "conversion_btn_already": {
+      "description": "Text for button already use in conversion notification",
+      "message": "Tôi đã dùng rồi"
+   },
+   "conversion_btn_try": {
+      "description": "Text for button try now in conversion notification",
+      "message": "Thử luôn"
+   },
+   "conversion_noti_header": {
+      "description": "Conversion notification tooltip header",
+      "message": "Bạn có biết"
+   },
+   "conversion_noti_message": {
+      "description": "Conversion notification tooltip message",
+      "message": "Chỉ cần bôi đen giá tiền, Cốc Cốc sẽ cho bạn biết giá VND tương ứng"
+   },
+   "converter_copied": {
+      "message": "Đã copy"
+   },
+   "converter_rate_by": {
+      "message": "Tỷ giá bởi"
+   },
+   "dict_cambridge_enen": {
+      "message": "Từ điển Cambridge Anh - Anh"
+   },
+   "dict_cambridge_envi": {
+      "message": "Từ điển Cambridge Anh - Việt"
+   },
+   "dict_cc_dictionary": {
+      "message": "Từ điển Cốc Cốc"
+   },
+   "dict_cc_feedback": {
+      "message": "Phản hồi"
+   },
+   "dict_cc_feedback_placeholder": {
+      "message": "Mô tả vấn đề của bạn"
+   },
+   "dict_cc_feedback_toast": {
+      "message": "Cảm ơn bạn đã gửi phản hồi"
+   },
+   "dict_cc_send_feedback": {
+      "message": "Gửi phản hồi"
+   },
+   "dict_grammar": {
+      "message": "Ngữ pháp"
+   },
+   "dict_oxford_enen": {
+      "message": "Từ điển Oxford Anh - Anh"
+   },
+   "dict_reference_for": {
+      "message": "Tham khảo thêm cho từ"
+   },
+   "dict_related_word": {
+      "message": "Các từ liên quan"
+   },
+   "dict_tab_1": {
+      "message": "Từ điển"
+   },
+   "dict_tab_2": {
+      "message": "Tham khảo thêm"
+   },
+   "dict_view_word": {
+      "message": "xem"
+   },
+   "dict_writing": {
+      "message": "Cách viết"
+   },
+   "lang__af": {
+      "message": "Tiếng Nam Phi"
+   },
+   "lang__am": {
+      "message": "Tiếng Amharic"
+   },
+   "lang__ar": {
+      "message": "Tiếng Ả Rập"
+   },
+   "lang__auto": {
+      "message": "Tự động"
+   },
+   "lang__az": {
+      "message": "Azerbaijan"
+   },
+   "lang__be": {
+      "message": "Bêlarut"
+   },
+   "lang__bg": {
+      "message": "Tiếng Bulgaria"
+   },
+   "lang__bn": {
+      "message": "Tiếng Bengali"
+   },
+   "lang__bs": {
+      "message": "Tiếng Bosnia"
+   },
+   "lang__ca": {
+      "message": "Catalan"
+   },
+   "lang__ceb": {
+      "message": "Cebuano"
+   },
+   "lang__co": {
+      "message": "Corsican"
+   },
+   "lang__cs": {
+      "message": "Séc"
+   },
+   "lang__cy": {
+      "message": "Xứ Wales"
+   },
+   "lang__da": {
+      "message": "Tiếng Đan Mạch"
+   },
+   "lang__de": {
+      "message": "Tiếng Đức"
+   },
+   "lang__el": {
+      "message": "Hy Lạp"
+   },
+   "lang__en": {
+      "message": "Tiếng Anh"
+   },
+   "lang__eo": {
+      "message": "Quốc tế ngữ"
+   },
+   "lang__es": {
+      "message": "Tiếng Tây Ban Nha"
+   },
+   "lang__et": {
+      "message": "Tiếng Estonia"
+   },
+   "lang__eu": {
+      "message": "Tiếng Basque"
+   },
+   "lang__fa": {
+      "message": "Tiếng Ba Tư"
+   },
+   "lang__fi": {
+      "message": "Tiếng Phần Lan"
+   },
+   "lang__fr": {
+      "message": "Tiếng Pháp"
+   },
+   "lang__fy": {
+      "message": "Tiếng Frisian"
+   },
+   "lang__ga": {
+      "message": "Ailen"
+   },
+   "lang__gd": {
+      "message": "Tiếng Gaelic Scotland"
+   },
+   "lang__gl": {
+      "message": "Galician"
+   },
+   "lang__gu": {
+      "message": "Gujarati"
+   },
+   "lang__ha": {
+      "message": "Hausa"
+   },
+   "lang__haw": {
+      "message": "Hawaii"
+   },
+   "lang__hi": {
+      "message": "Tiếng Hindi"
+   },
+   "lang__hmn": {
+      "message": "Hmong"
+   },
+   "lang__hr": {
+      "message": "Tiếng Croatia"
+   },
+   "lang__ht": {
+      "message": "Tiếng Creole Haiti"
+   },
+   "lang__hu": {
+      "message": "Hungary"
+   },
+   "lang__hy": {
+      "message": "Tiếng Armenia"
+   },
+   "lang__id": {
+      "message": "Tiếng Indonesia"
+   },
+   "lang__ig": {
+      "message": "Igbo"
+   },
+   "lang__is": {
+      "message": "Tiếng Iceland"
+   },
+   "lang__it": {
+      "message": "Tiếng Ý"
+   },
+   "lang__iw": {
+      "message": "Tiếng Do Thái"
+   },
+   "lang__ja": {
+      "message": "Tiếng Nhật"
+   },
+   "lang__jw": {
+      "message": "Tiếng Java"
+   },
+   "lang__ka": {
+      "message": "Gruzia"
+   },
+   "lang__kk": {
+      "message": "Kazakhstan"
+   },
+   "lang__km": {
+      "message": "Khmer"
+   },
+   "lang__kn": {
+      "message": "Tiếng Kannada"
+   },
+   "lang__ko": {
+      "message": "Tiếng Hàn"
+   },
+   "lang__ku": {
+      "message": "Tiếng Kurd (Kurmanji)"
+   },
+   "lang__ky": {
+      "message": "Kyrgyzstan"
+   },
+   "lang__la": {
+      "message": "Tiếng Latinh"
+   },
+   "lang__lb": {
+      "message": "Luxembourg"
+   },
+   "lang__lo": {
+      "message": "Lào"
+   },
+   "lang__lt": {
+      "message": "Tiếng Litva"
+   },
+   "lang__lv": {
+      "message": "Tiếng Latvia"
+   },
+   "lang__ma": {
+      "message": "Punjabi"
+   },
+   "lang__mg": {
+      "message": "Malagasy"
+   },
+   "lang__mi": {
+      "message": "Maori"
+   },
+   "lang__mk": {
+      "message": "Tiếng Macedonia"
+   },
+   "lang__ml": {
+      "message": "Malayalam"
+   },
+   "lang__mn": {
+      "message": "Mông Cổ"
+   },
+   "lang__mr": {
+      "message": "Marathi"
+   },
+   "lang__ms": {
+      "message": "Mã Lai"
+   },
+   "lang__mt": {
+      "message": "Tiếng Malta"
+   },
+   "lang__my": {
+      "message": "Myanmar (Miến Điện)"
+   },
+   "lang__ne": {
+      "message": "Tiếng Nepal"
+   },
+   "lang__nl": {
+      "message": "Tiếng Hà Lan"
+   },
+   "lang__no": {
+      "message": "Tiếng Na Uy"
+   },
+   "lang__ny": {
+      "message": "Chichewa"
+   },
+   "lang__pl": {
+      "message": "Tiếng Ba Lan"
+   },
+   "lang__ps": {
+      "message": "Tiếng Pa-tô"
+   },
+   "lang__pt": {
+      "message": "Tiếng Bồ Đào Nha"
+   },
+   "lang__ro": {
+      "message": "Rumani"
+   },
+   "lang__ru": {
+      "message": "Tiếng Nga"
+   },
+   "lang__sd": {
+      "message": "Tiếng Sindhi"
+   },
+   "lang__si": {
+      "message": "Sinhala"
+   },
+   "lang__sk": {
+      "message": "Tiếng Slovak"
+   },
+   "lang__sl": {
+      "message": "Tiếng Slovenia"
+   },
+   "lang__sm": {
+      "message": "Samoan"
+   },
+   "lang__sn": {
+      "message": "Shona"
+   },
+   "lang__so": {
+      "message": "Somali"
+   },
+   "lang__sq": {
+      "message": "Tiếng Albania"
+   },
+   "lang__sr": {
+      "message": "Người Serbia"
+   },
+   "lang__st": {
+      "message": "Sesotho"
+   },
+   "lang__su": {
+      "message": "Tiếng Sundan"
+   },
+   "lang__sv": {
+      "message": "Tiếng Thụy Điển"
+   },
+   "lang__sw": {
+      "message": "Tiếng Swahili"
+   },
+   "lang__ta": {
+      "message": "Tamil"
+   },
+   "lang__te": {
+      "message": "Telugu"
+   },
+   "lang__tg": {
+      "message": "Tajik"
+   },
+   "lang__th": {
+      "message": "Thái"
+   },
+   "lang__tl": {
+      "message": "Philippines"
+   },
+   "lang__tr": {
+      "message": "Thổ Nhĩ Kỳ"
+   },
+   "lang__uk": {
+      "message": "Tiếng Ukraina"
+   },
+   "lang__ur": {
+      "message": "Tiếng Urdu"
+   },
+   "lang__uz": {
+      "message": "Tiếng Uzbek"
+   },
+   "lang__vi": {
+      "message": "Tiếng Việt"
+   },
+   "lang__xh": {
+      "message": "Xhosa"
+   },
+   "lang__yi": {
+      "message": "Tiếng Yiddish"
+   },
+   "lang__yo": {
+      "message": "Yoruba"
+   },
+   "lang__zh_cn": {
+      "message": "Tiếng Trung giản thể"
+   },
+   "lang__zh_tw": {
+      "message": "Tiếng Trung phồn thể"
+   },
+   "lang__zu": {
+      "message": "Zulu"
+   },
+   "options_currency_converter": {
+      "description": "Bật tính năng Chuyển đổi ngoại tệ",
+      "message": "Bật tính năng chuyển đổi ngoại tệ"
+   },
+   "options_double_click_translate": {
+      "description": "Options' enable translate on double click label",
+      "message": "Nhấp đúp chuột vào từ để dịch sang Tiếng Việt"
+   },
+   "options_input_translate": {
+      "description": "Options' enable translate in input/textarea forms label",
+      "message": "Hiển thị nút Dịch trong khung soạn thảo"
+   },
+   "options_section_airewrite_title": {
+      "message": "Viết lại với AI"
+   },
+   "options_section_chatgpt_title": {
+      "message": "ChatGPT"
+   },
+   "options_section_currency_converter_title": {
+      "message": "Chuyển đổi ngoại tệ"
+   },
+   "options_section_translate_title": {
+      "message": "Dịch"
+   },
+   "options_show_chatgpt_in_textarea": {
+      "message": "Hiển thị nút ChatGPT trong khung soạn thảo"
+   },
+   "options_show_chatgpt_when_highlight": {
+      "message": "Hiển thị nút ChatGPT khi bôi đen từ hoặc văn bản"
+   },
+   "options_show_rewrite_btn_in_textarea": {
+      "message": "Hiển thị nút chấm “Viết lại” trong khung soạn thảo"
+   },
+   "options_show_rewrite_btn_when_highlight_in_textarea": {
+      "message": "Hiển thị nút “Viết lại” khi bôi đen văn bản trong khung soạn thảo"
+   },
+   "options_show_tooltip": {
+      "description": "Options' enable show tooltip when blackening a word/phrase",
+      "message": "Hiển thị nút Dịch khi bôi đen từ hoặc văn bản"
+   },
+   "options_title": {
+      "description": "Options page title",
+      "message": "Cài đặt tính năng"
+   },
+   "sidePanel_onboard_pin_message": {
+      "message": "Ghim cửa sổ sẽ giúp bạn trải nghiệm Tự động dịch đoạn văn khi bôi đen tốt hơn!"
+   },
+   "tooltip_back": {
+      "message": "Quay lại"
+   },
+   "tooltip_close": {
+      "message": "Đóng"
+   },
+   "tooltip_copy": {
+      "message": "Sao chép"
+   },
+   "tooltip_done": {
+      "message": "Xong"
+   },
+   "tooltip_edit": {
+      "message": "Sửa"
+   },
+   "tooltip_hide_temporary": {
+      "message": "Tạm ẩn trên trang này"
+   },
+   "tooltip_listen": {
+      "message": "Nghe"
+   },
+   "tooltip_retry": {
+      "message": "Thử lại"
+   },
+   "tooltip_search": {
+      "message": "Tìm kiếm"
+   },
+   "tooltip_setting": {
+      "message": "Cài đặt"
+   },
+   "tooltip_swap_language": {
+      "message": "Hoán đổi ngôn ngữ"
+   },
+   "trans_auto_translate_when_highlight": {
+      "message": "Tự động dịch đoạn văn khi bôi đen"
+   },
+   "trans_by_google": {
+      "message": "Dịch bởi Google Translate"
+   },
+   "trans_copied": {
+      "message": "Đã sao chép nội dung"
+   },
+   "trans_failed_desc": {
+      "message": "Kiểm tra lại kết nối mạng của bạn và thử lại sau"
+   },
+   "trans_failed_title": {
+      "message": "Không thể dịch"
+   },
+   "trans_failed_to_translate": {
+      "message": "Không thể dịch. Vui lòng kiểm tra lại kết nối mạng và thử lại sau."
+   },
+   "trans_original": {
+      "message": "Văn bản gốc"
+   },
+   "trans_title": {
+      "message": "Dịch"
+   },
+   "trans_translate_from": {
+      "message": "Dịch từ"
+   },
+   "trans_translate_to": {
+      "message": "Dịch sang"
+   },
+   "trans_translated": {
+      "message": "Bản dịch"
+   },
+   "trans_translating": {
+      "message": "Đang dịch"
+   },
+   "trigger_insert_translation": {
+      "message": "Chèn bản dịch"
+   },
+   "trigger_translate": {
+      "message": "Dịch"
+   }
+}

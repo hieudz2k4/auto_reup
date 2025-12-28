@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+.pnpm-store
+
+# Environment
+.env
+.env.local
+
+# Secrets
+backend/client_secrets.json
+backend/token.json
+backend/cookies/
+backend/chrome_profile/
+backend/playwright_tiktok_profile/
+backend/playwright_facebook_profile/
+
+# Build
+.next/
+build/
+dist/
+*.pyc
+
+# System
+.DS_Store

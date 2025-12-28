@@ -1,0 +1,42 @@
+{
+   "background": {
+      "service_worker": "service-worker-loader.js",
+      "type": "module"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "exclude_matches": [ "http://coccoc.com/webhp*", "https://coccoc.com/webhp*", "https://recap.coccoc.com/*", "*://*.g.doubleclick.net/*" ],
+      "js": [ "assets/index.ts-loader.js" ],
+      "matches": [ "\u003Call_urls>" ]
+   } ],
+   "default_locale": "en",
+   "description": "__MSG_appDescription__",
+   "externally_connectable": {
+      "matches": [ "https://coccoc.com/search*", "https://*.coccoc.com/search*" ]
+   },
+   "host_permissions": [ "http://*/*", "https://*/*" ],
+   "icons": {
+      "128": "src/assets/icons/icon-128.png",
+      "16": "src/assets/icons/icon-16.png",
+      "32": "src/assets/icons/icon-32.png",
+      "48": "src/assets/icons/icon-48.png"
+   },
+   "key": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDCXJNh5s3sXkhBXyo2YwqAwVEunxvXVY+NOL2NdAkfqtTDxWBU6lmjvmK05EmK1+8mQVl1tsf4Ikb8S2mWx2XK3Smq0tkZoUVldXVz2qcmGwdWs9gT68vDBGDGHQCXuwZfCsPfZL9GxiFcvYcia7kaBtrtWjJEF2GPM0fL2h2p6QIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_appName__",
+   "options_ui": {
+      "open_in_tab": true,
+      "page": "src/pages/options/options.html"
+   },
+   "permissions": [ "alarms", "tabs", "cookies", "contextMenus", "storage", "metricsPrivate", "tts", "offscreen", "sidePanel" ],
+   "side_panel": {
+      "default_path": "src/pages/sidepanel/index.html"
+   },
+   "version": "3.3.8",
+   "version_name": "3.3.8",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "css/common.css", "css/style.css", "images/*", "css/banner.css", "assets/store.js", "assets/index.js", "assets/FeedbackDialog.js", "assets/constants.js", "assets/feature.js", "assets/ai-chat.js", "assets/index.ts.js" ],
+      "use_dynamic_url": false
+   } ]
+}

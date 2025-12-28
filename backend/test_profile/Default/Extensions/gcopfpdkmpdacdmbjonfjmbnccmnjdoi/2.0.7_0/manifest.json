@@ -1,0 +1,36 @@
+{
+   "author": "CocCoc Team",
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "js": [ "messenger-button.js" ],
+      "matches": [ "https://www.messenger.com/*" ],
+      "run_at": "document_idle"
+   }, {
+      "js": [ "content-script.js" ],
+      "matches": [ "https://chat.openai.com/*" ],
+      "run_at": "document_idle"
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self'; object-src 'self'"
+   },
+   "default_locale": "en",
+   "externally_connectable": {
+      "matches": [ "https://coccoc.com/webhp*", "http://coccoc.com/webhp*", "https://newtab.coccoc.com/webhp*", "http://newtab.coccoc.com/webhp*" ]
+   },
+   "host_permissions": [ "http://*/*", "https://*/*", "http://*.coccoc.com/", "https://*.coccoc.com/" ],
+   "icons": {
+      "128": "icon128.png"
+   },
+   "key": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQChp2jCKN4HykExNrcIgRGBtggR/FFy+gII1i4REWZVFceHkXPnOfBS0yPgHtgvY2VZKwhd9P20UkQbhTjgepTa+jWCEqkQClXtUIxGxEJF1mpWwHKzYs0Fu5nNI9OMFH6lNT8IxD/YJMFR3y4tnHj7xhtcAUEG3gX9mCUN1Td+oQIDAQAB",
+   "manifest_version": 3,
+   "name": "Cache Service",
+   "permissions": [ "tabs", "webNavigation", "storage", "prefetch", "alarms", "notifications", "cookies", "topSites", "offscreen", "unlimitedStorage" ],
+   "update_url": "https://browser.coccoc.com/service/update2/crx",
+   "version": "2.0.7",
+   "web_accessible_resources": [ {
+      "matches": [ "*://*/*" ],
+      "resources": [ "css/dock.css", "imgs/icons/*.*", "icons/*", "exist-status.json", "zen-info.json", "features.json" ]
+   } ]
+}

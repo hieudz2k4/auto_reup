@@ -1,0 +1,563 @@
+{
+   "___": {
+      "message": ""
+   },
+   "appDescription": {
+      "description": "The description of the application",
+      "message": "Instantly look up words and translate text without ever leaving your current tab."
+   },
+   "appName": {
+      "description": "The name of the application",
+      "message": "Dictionary and Translation"
+   },
+   "btn_cancel": {
+      "message": "Cancel"
+   },
+   "btn_submit": {
+      "message": "Submit"
+   },
+   "context_menu_airewrite": {
+      "message": "Viết lại với AI"
+   },
+   "context_menu_chatgpt": {
+      "message": "ChatGPT"
+   },
+   "context_menu_chatgpt_change_lang": {
+      "message": "Response language"
+   },
+   "context_menu_chatgpt_change_lang_cn": {
+      "message": "Chinese"
+   },
+   "context_menu_chatgpt_change_lang_en": {
+      "message": "English"
+   },
+   "context_menu_chatgpt_change_lang_origin": {
+      "message": "Original language"
+   },
+   "context_menu_chatgpt_change_lang_vi": {
+      "message": "Vietnamese"
+   },
+   "context_menu_chatgpt_explain": {
+      "message": "Explain"
+   },
+   "context_menu_chatgpt_proofread": {
+      "message": "Proofread"
+   },
+   "context_menu_chatgpt_quiz": {
+      "message": "Quiz me"
+   },
+   "context_menu_chatgpt_settings": {
+      "message": "Settings"
+   },
+   "context_menu_chatgpt_summarize": {
+      "message": "Summarize"
+   },
+   "context_menu_translate": {
+      "description": "Context menu template to prompt translation",
+      "message": "Translate: %s"
+   },
+   "conversion_btn_already": {
+      "description": "Text for button already use in conversion notification",
+      "message": "I already used"
+   },
+   "conversion_btn_try": {
+      "description": "Text for button try now in conversion notification",
+      "message": "Try now"
+   },
+   "conversion_noti_header": {
+      "description": "Conversion notification tooltip header",
+      "message": "Do you know"
+   },
+   "conversion_noti_message": {
+      "description": "Conversion notification tooltip message",
+      "message": "Cốc Cốc can show the price in VND by selecting the price"
+   },
+   "converter_copied": {
+      "message": "Copied"
+   },
+   "converter_rate_by": {
+      "message": "Exchange rate by"
+   },
+   "dict_cambridge_enen": {
+      "message": "Cambridge Dictionary English - English"
+   },
+   "dict_cambridge_envi": {
+      "message": "Cambridge Dictionary English - Vietnamese"
+   },
+   "dict_cc_dictionary": {
+      "message": "Cốc Cốc Dictionary"
+   },
+   "dict_cc_feedback": {
+      "message": "Feedback"
+   },
+   "dict_cc_feedback_placeholder": {
+      "message": "Describe your issues"
+   },
+   "dict_cc_feedback_toast": {
+      "message": "Thank you for your feedback"
+   },
+   "dict_cc_send_feedback": {
+      "message": "Send feedback"
+   },
+   "dict_grammar": {
+      "message": "Grammar"
+   },
+   "dict_oxford_enen": {
+      "message": "Oxford Dictionary English - English"
+   },
+   "dict_reference_for": {
+      "message": "Refer to other sources for"
+   },
+   "dict_related_word": {
+      "message": "Related words"
+   },
+   "dict_tab_1": {
+      "message": "Dictionary"
+   },
+   "dict_tab_2": {
+      "message": "References"
+   },
+   "dict_view_word": {
+      "message": "see"
+   },
+   "dict_writing": {
+      "message": "How to write"
+   },
+   "lang__af": {
+      "message": "Afrikaans"
+   },
+   "lang__am": {
+      "message": "Amharic"
+   },
+   "lang__ar": {
+      "message": "Arabic"
+   },
+   "lang__auto": {
+      "message": "Automatic"
+   },
+   "lang__az": {
+      "message": "Azerbaijani"
+   },
+   "lang__be": {
+      "message": "Belarusian"
+   },
+   "lang__bg": {
+      "message": "Bulgarian"
+   },
+   "lang__bn": {
+      "message": "Bengali"
+   },
+   "lang__bs": {
+      "message": "Bosnian"
+   },
+   "lang__ca": {
+      "message": "Catalan"
+   },
+   "lang__ceb": {
+      "message": "Cebuano"
+   },
+   "lang__co": {
+      "message": "Corsican"
+   },
+   "lang__cs": {
+      "message": "Czech"
+   },
+   "lang__cy": {
+      "message": "Welsh"
+   },
+   "lang__da": {
+      "message": "Danish"
+   },
+   "lang__de": {
+      "message": "German"
+   },
+   "lang__el": {
+      "message": "Greek"
+   },
+   "lang__en": {
+      "message": "English"
+   },
+   "lang__eo": {
+      "message": "Esperanto"
+   },
+   "lang__es": {
+      "message": "Spanish"
+   },
+   "lang__et": {
+      "message": "Estonian"
+   },
+   "lang__eu": {
+      "message": "Basque"
+   },
+   "lang__fa": {
+      "message": "Persian"
+   },
+   "lang__fi": {
+      "message": "Finnish"
+   },
+   "lang__fr": {
+      "message": "French"
+   },
+   "lang__fy": {
+      "message": "Frisian"
+   },
+   "lang__ga": {
+      "message": "Irish"
+   },
+   "lang__gd": {
+      "message": "Scots Gaelic"
+   },
+   "lang__gl": {
+      "message": "Galician"
+   },
+   "lang__gu": {
+      "message": "Gujarati"
+   },
+   "lang__ha": {
+      "message": "Hausa"
+   },
+   "lang__haw": {
+      "message": "Hawaiian"
+   },
+   "lang__hi": {
+      "message": "Hindi"
+   },
+   "lang__hmn": {
+      "message": "Hmong"
+   },
+   "lang__hr": {
+      "message": "Croatian"
+   },
+   "lang__ht": {
+      "message": "Haitian Creole"
+   },
+   "lang__hu": {
+      "message": "Hungarian"
+   },
+   "lang__hy": {
+      "message": "Armenian"
+   },
+   "lang__id": {
+      "message": "Indonesian"
+   },
+   "lang__ig": {
+      "message": "Igbo"
+   },
+   "lang__is": {
+      "message": "Icelandic"
+   },
+   "lang__it": {
+      "message": "Italian"
+   },
+   "lang__iw": {
+      "message": "Hebrew"
+   },
+   "lang__ja": {
+      "message": "Japanese"
+   },
+   "lang__jw": {
+      "message": "Javanese"
+   },
+   "lang__ka": {
+      "message": "Georgian"
+   },
+   "lang__kk": {
+      "message": "Kazakh"
+   },
+   "lang__km": {
+      "message": "Khmer"
+   },
+   "lang__kn": {
+      "message": "Kannada"
+   },
+   "lang__ko": {
+      "message": "Korean"
+   },
+   "lang__ku": {
+      "message": "Kurdish (Kurmanji)"
+   },
+   "lang__ky": {
+      "message": "Kyrgyz"
+   },
+   "lang__la": {
+      "message": "Latin"
+   },
+   "lang__lb": {
+      "message": "Luxembourgish"
+   },
+   "lang__lo": {
+      "message": "Lao"
+   },
+   "lang__lt": {
+      "message": "Lithuanian"
+   },
+   "lang__lv": {
+      "message": "Latvian"
+   },
+   "lang__ma": {
+      "message": "Punjabi"
+   },
+   "lang__mg": {
+      "message": "Malagasy"
+   },
+   "lang__mi": {
+      "message": "Maori"
+   },
+   "lang__mk": {
+      "message": "Macedonian"
+   },
+   "lang__ml": {
+      "message": "Malayalam"
+   },
+   "lang__mn": {
+      "message": "Mongolian"
+   },
+   "lang__mr": {
+      "message": "Marathi"
+   },
+   "lang__ms": {
+      "message": "Malay"
+   },
+   "lang__mt": {
+      "message": "Maltese"
+   },
+   "lang__my": {
+      "message": "Myanmar (Burmese)"
+   },
+   "lang__ne": {
+      "message": "Nepali"
+   },
+   "lang__nl": {
+      "message": "Dutch"
+   },
+   "lang__no": {
+      "message": "Norwegian"
+   },
+   "lang__ny": {
+      "message": "Chichewa"
+   },
+   "lang__pl": {
+      "message": "Polish"
+   },
+   "lang__ps": {
+      "message": "Pashto"
+   },
+   "lang__pt": {
+      "message": "Portuguese"
+   },
+   "lang__ro": {
+      "message": "Romanian"
+   },
+   "lang__ru": {
+      "message": "Russian"
+   },
+   "lang__sd": {
+      "message": "Sindhi"
+   },
+   "lang__si": {
+      "message": "Sinhala"
+   },
+   "lang__sk": {
+      "message": "Slovak"
+   },
+   "lang__sl": {
+      "message": "Slovenian"
+   },
+   "lang__sm": {
+      "message": "Samoan"
+   },
+   "lang__sn": {
+      "message": "Shona"
+   },
+   "lang__so": {
+      "message": "Somali"
+   },
+   "lang__sq": {
+      "message": "Albanian"
+   },
+   "lang__sr": {
+      "message": "Serbian"
+   },
+   "lang__st": {
+      "message": "Sesotho"
+   },
+   "lang__su": {
+      "message": "Sundanese"
+   },
+   "lang__sv": {
+      "message": "Swedish"
+   },
+   "lang__sw": {
+      "message": "Swahili"
+   },
+   "lang__ta": {
+      "message": "Tamil"
+   },
+   "lang__te": {
+      "message": "Telugu"
+   },
+   "lang__tg": {
+      "message": "Tajik"
+   },
+   "lang__th": {
+      "message": "Thai"
+   },
+   "lang__tl": {
+      "message": "Filipino"
+   },
+   "lang__tr": {
+      "message": "Turkish"
+   },
+   "lang__uk": {
+      "message": "Ukrainian"
+   },
+   "lang__ur": {
+      "message": "Urdu"
+   },
+   "lang__uz": {
+      "message": "Uzbek"
+   },
+   "lang__vi": {
+      "message": "Vietnamese"
+   },
+   "lang__xh": {
+      "message": "Xhosa"
+   },
+   "lang__yi": {
+      "message": "Yiddish"
+   },
+   "lang__yo": {
+      "message": "Yoruba"
+   },
+   "lang__zh_cn": {
+      "message": "Chinese Simplified"
+   },
+   "lang__zh_tw": {
+      "message": "Chinese Traditional"
+   },
+   "lang__zu": {
+      "message": "Zulu"
+   },
+   "options_currency_converter": {
+      "description": "Enable Unit converter feature",
+      "message": "Enable Currency converter"
+   },
+   "options_double_click_translate": {
+      "description": "Options' enable translate on double click label",
+      "message": "Double click on word to translate to Vietnamese"
+   },
+   "options_input_translate": {
+      "description": "Options' enable translate in input/textarea forms label",
+      "message": "Enable Translate button in text input area"
+   },
+   "options_section_airewrite_title": {
+      "message": "AI Rewrite"
+   },
+   "options_section_chatgpt_title": {
+      "message": "ChatGPT"
+   },
+   "options_section_currency_converter_title": {
+      "message": "Currency Converter"
+   },
+   "options_section_translate_title": {
+      "message": "Translate"
+   },
+   "options_show_chatgpt_in_textarea": {
+      "message": "Enable ChatGPT button in text input area"
+   },
+   "options_show_chatgpt_when_highlight": {
+      "message": "Enable ChatGPT button when selecting text"
+   },
+   "options_show_rewrite_btn_in_textarea": {
+      "message": "Enable Rewrite dot button in text input area"
+   },
+   "options_show_rewrite_btn_when_highlight_in_textarea": {
+      "message": "Enable Rewrite button when selecting text in text input area"
+   },
+   "options_show_tooltip": {
+      "description": "Options' enable show tooltip when blackening a word/phrase",
+      "message": "Show Translate button when selecting text"
+   },
+   "options_title": {
+      "description": "Options page title",
+      "message": "Settings"
+   },
+   "sidePanel_onboard_pin_message": {
+      "message": "Pinning the window brings you a better experience with Auto-translate text when highlighted!"
+   },
+   "tooltip_back": {
+      "message": "Go back"
+   },
+   "tooltip_close": {
+      "message": "Close"
+   },
+   "tooltip_copy": {
+      "message": "Copy"
+   },
+   "tooltip_done": {
+      "message": "Done"
+   },
+   "tooltip_edit": {
+      "message": "Edit"
+   },
+   "tooltip_hide_temporary": {
+      "message": "Temporarily hide the panel on this page"
+   },
+   "tooltip_listen": {
+      "message": "Listen"
+   },
+   "tooltip_retry": {
+      "message": "Retry"
+   },
+   "tooltip_search": {
+      "message": "Search"
+   },
+   "tooltip_setting": {
+      "message": "Settings"
+   },
+   "tooltip_swap_language": {
+      "message": "Swap languages"
+   },
+   "trans_auto_translate_when_highlight": {
+      "message": "Auto-translate text when highlighted"
+   },
+   "trans_by_google": {
+      "message": "Translated by Google Translate"
+   },
+   "trans_copied": {
+      "message": "Content copied"
+   },
+   "trans_failed_desc": {
+      "message": "Check your internet connection and try again"
+   },
+   "trans_failed_title": {
+      "message": "Couldn't translate"
+   },
+   "trans_failed_to_translate": {
+      "message": "Couldn't translate. Please check your internet connection and try again."
+   },
+   "trans_original": {
+      "message": "Original text"
+   },
+   "trans_title": {
+      "message": "Translate"
+   },
+   "trans_translate_from": {
+      "message": "Translate from"
+   },
+   "trans_translate_to": {
+      "message": "Translate to"
+   },
+   "trans_translated": {
+      "message": "Translated text"
+   },
+   "trans_translating": {
+      "message": "Translating"
+   },
+   "trigger_insert_translation": {
+      "message": "Insert translated text"
+   },
+   "trigger_translate": {
+      "message": "Translate"
+   }
+}

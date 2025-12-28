@@ -1,0 +1,5 @@
+2025/12/28-15:46:42.046 230c3a Creating DB /Users/macbook/Desktop/document/mmo/backend/backend/playwright_tiktok_profile/Default/Local Storage/leveldb since it was missing.
+2025/12/28-15:46:42.065 230c3a Reusing MANIFEST /Users/macbook/Desktop/document/mmo/backend/backend/playwright_tiktok_profile/Default/Local Storage/leveldb/MANIFEST-000001
+2025/12/28-15:47:42.090 230c3d Level-0 table #5: started
+2025/12/28-15:47:42.095 230c3d Level-0 table #5: 110266 bytes OK
+2025/12/28-15:47:42.102 230c3d Delete type=0 #3
